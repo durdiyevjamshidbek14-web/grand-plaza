@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lag="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Plaza - Hashamat va Qulaylik Maskani</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+        <header class="navbar">
+
+        <div class="logo">GRAND <span>PLAZA</span></div>
+        <nav>
+                <ul class="nav-links">
+                <li><a href="#index.tml">Bosh sahifa</a></li>
+                <li><a href="#xonalar.html">Xonalar</a></li>
+                <li><a href="#xizmatlar">Xizmatlar</a></li>
+                <li><a href="#bron.html">Bron qilish</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <section id="home" class="hero">
+        <h1>Toshkentning Eng Hashamatli Mehmonxonasi</h1>
+        <p>Grand Plaza - qulaylik, sifat va hashamat maskani!</p>
+        <a href="#bron" class="btn">Xona Bron Qilish</a>
+    </section>
+
+
+         <section id="xonalar">
+        <h2 class="title">Bizning Xonalar</h2>
+        </section>
+
+            <div class="cards">
+              <div class="card">
+            <h3>Standart Xona</h3>
+            <p>2 kishi | Wi-fi | Konditsioner</p>
+            <b>350 000 so'm / kecha</b><br><br>
+            <button onclick="bronTanla()">Bron qilish</button>
+            </div>
+
+
+            <div class="card gold">
+            <h3>Lux Xona</h3>
+            <p>2 kishi | Nonushta |Basseyn</p>
+            <b>650 000 so'm / kecha</b><br><br>
+            <button onclick="bronTanla()">Bron qilish</button>
+            </div>
+
+
+            <div class="card">
+            <h3>Prezident Lux</h3>
+            <p>4 kishi | VIP | Transport</p>
+            <b>1 200 000 so'm / kecha</b><br><br>
+            <button onclick="bronTanla()">Bron qilish</button>
+        </div>
+    </div>
+    </section> 
+
+        <section id="xizmatlar">
+        <h2 class="title">Xizmatlarimiz</h2>
+        <p>Restoran | Basseyn | Sport zal | Transport | Bepul avtoturargoh</p>
+        <p>Toshkent sh., Amir Temur ko'chasi 12</p>
+        <p>+998 94 167 10 28</p>
+         </section>
+
+
+        <section id="bron">
+        <h2 class="title">Tezkor Bron Qilish</h2>
+        <form class="bron-form">
+            <p>Ismingiz:</p>
+            <input id="ism" type="text" placeholder="Ismingizni yozing!">
+
+
+            <p>Telefon:</p>
+            <input id="tel" type="text" placeholder="+998 90 123 45 67!">
+
+
+            <p>Xona turi:</p>
+            <select id="xona">
+                <option>Standart - 350 000 so'm</option>
+                <option>Lux - 650 000 so'm</option>
+                <option>Prezident - 1 200 000 so'm</option>
+            </select>
+
+            <p>Kelish sanasi:</p>
+            <input id="sana" type="date">
+
+            <button type="button" onclick="bronYubor()">Bronni Tasdiqlash</button>
+        </form>
+    </section>
+
+
+    <footer>
+    <p>2026 Grand Plaza - Toshkent | +998 94 167 10 28 | info@grandplaza.uz</p>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
